@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Positive Power</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#faf6ec;color:#3a3226;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;padding:28px 16px 40px;line-height:1.45}
+.wrap{max-width:760px;margin:0 auto}
+header{text-align:center;padding:10px 6px 22px}
+h1{font-family:Georgia,'Playfair Display',serif;font-size:42px;color:#4a3f2a}
+h1 .gold{color:#b8860b}
+.tag{margin-top:8px;color:#7a6f5a;font-size:16px}
+.rule{height:2px;background:linear-gradient(90deg,transparent,#c9a227,#e8c766,#c9a227,transparent);margin:18px 0 6px}
+.count{display:inline-block;margin-top:14px;background:#fff8e6;border:1px solid #c9a227;color:#8a6d1a;border-radius:999px;padding:7px 16px;font-weight:600;font-size:14px}
+.card{background:#fffdf7;border:1px solid #e8ddc4;border-radius:16px;padding:16px 18px 18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(120,95,40,.07)}
+.top{display:flex;justify-content:space-between;align-items:center}
+.num{font-family:Georgia,serif;font-size:22px;font-weight:bold;color:#4a3f2a}
+.time{background:#f3ead2;color:#8a6d1a;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.badge{margin-top:8px;font-size:13px;color:#9a8c6f}
+.cap{margin:12px 0 16px;font-size:16px;color:#554a38}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{flex:1;min-width:100px;text-align:center;padding:13px 10px;border-radius:12px;font-size:16px;font-weight:700;border:0;cursor:pointer;text-decoration:none}
+.download{background:linear-gradient(180deg,#e8c766,#c9a227);color:#3a2f10}
+.copy{background:#4a3f2a;color:#faf6ec}
+.delete{background:#fff;color:#b3261e;border:1.5px solid #e0a49f;flex:0 1 110px}
+.delete.armed{background:#b3261e;color:#fff;border-color:#b3261e}
+.btn:active{transform:scale(.98)}
+footer{text-align:center;color:#9a8c6f;font-size:13px;padding:18px 0 6px}
+.empty{text-align:center;color:#7a6f5a;padding:40px 0;display:none}
+</style></head><body><div class="wrap">
+<header><h1>The <span class="gold">Positive</span> Power</h1>
+<div class="tag">Daily words for peace, hope and healing</div>
+<div class="count" id="count">15 posts</div><div class="rule"></div></header>
+<main id="cards">
+<article class="card" id="card-01" data-id="post-01">
+  <div class="top"><span class="num">Post 01</span><span class="time">6:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Good morning. A new day is a new chance to begin again.</p>
+  <div class="btns">
+    <a class="btn download" href="post-01.png" download="positive-power-post-01.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Good morning. A new day is a new chance to begin again.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-01')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-02" data-id="post-02">
+  <div class="top"><span class="num">Post 02</span><span class="time">7:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Thank You, God, for the blessings I almost forgot to notice.</p>
+  <div class="btns">
+    <a class="btn download" href="post-02.png" download="positive-power-post-02.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Thank You, God, for the blessings I almost forgot to notice.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-02')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-03" data-id="post-03">
+  <div class="top"><span class="num">Post 03</span><span class="time">8:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Healing takes time, and that is perfectly okay.</p>
+  <div class="btns">
+    <a class="btn download" href="post-03.png" download="positive-power-post-03.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Healing takes time, and that is perfectly okay.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-03')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-04" data-id="post-04">
+  <div class="top"><span class="num">Post 04</span><span class="time">9:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">You are enough, exactly as you are today.</p>
+  <div class="btns">
+    <a class="btn download" href="post-04.png" download="positive-power-post-04.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="You are enough, exactly as you are today.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-04')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-05" data-id="post-05">
+  <div class="top"><span class="num">Post 05</span><span class="time">10:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Walk away from negativity. Your peace is worth more.</p>
+  <div class="btns">
+    <a class="btn download" href="post-05.png" download="positive-power-post-05.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Walk away from negativity. Your peace is worth more.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-05')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-06" data-id="post-06">
+  <div class="top"><span class="num">Post 06</span><span class="time">11:30 pm PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Hope is the light that finds you in the dark.</p>
+  <div class="btns">
+    <a class="btn download" href="post-06.png" download="positive-power-post-06.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Hope is the light that finds you in the dark.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-06')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-07" data-id="post-07">
+  <div class="top"><span class="num">Post 07</span><span class="time">12:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Breathe. Let your mind rest like the calm sea.</p>
+  <div class="btns">
+    <a class="btn download" href="post-07.png" download="positive-power-post-07.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Breathe. Let your mind rest like the calm sea.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-07')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-08" data-id="post-08">
+  <div class="top"><span class="num">Post 08</span><span class="time">1:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Strong roots grow through the hardest seasons.</p>
+  <div class="btns">
+    <a class="btn download" href="post-08.png" download="positive-power-post-08.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Strong roots grow through the hardest seasons.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-08')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-09" data-id="post-09">
+  <div class="top"><span class="num">Post 09</span><span class="time">2:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">God sees your tears and He has not forgotten you.</p>
+  <div class="btns">
+    <a class="btn download" href="post-09.png" download="positive-power-post-09.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="God sees your tears and He has not forgotten you.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-09')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-10" data-id="post-10">
+  <div class="top"><span class="num">Post 10</span><span class="time">3:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Choose happiness. It looks beautiful on you.</p>
+  <div class="btns">
+    <a class="btn download" href="post-10.png" download="positive-power-post-10.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Choose happiness. It looks beautiful on you.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-10')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-11" data-id="post-11">
+  <div class="top"><span class="num">Post 11</span><span class="time">4:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Not everyone deserves access to your energy.</p>
+  <div class="btns">
+    <a class="btn download" href="post-11.png" download="positive-power-post-11.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Not everyone deserves access to your energy.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-11')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-12" data-id="post-12">
+  <div class="top"><span class="num">Post 12</span><span class="time">5:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Every small step forward is still progress.</p>
+  <div class="btns">
+    <a class="btn download" href="post-12.png" download="positive-power-post-12.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Every small step forward is still progress.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-12')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-13" data-id="post-13">
+  <div class="top"><span class="num">Post 13</span><span class="time">6:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Peace begins the moment you stop forcing everything.</p>
+  <div class="btns">
+    <a class="btn download" href="post-13.png" download="positive-power-post-13.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Peace begins the moment you stop forcing everything.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-13')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-14" data-id="post-14">
+  <div class="top"><span class="num">Post 14</span><span class="time">7:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">You have survived hard days before. You will survive this too.</p>
+  <div class="btns">
+    <a class="btn download" href="post-14.png" download="positive-power-post-14.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="You have survived hard days before. You will survive this too.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-14')">Delete</button>
+  </div>
+</article>
+<article class="card" id="card-15" data-id="post-15">
+  <div class="top"><span class="num">Post 15</span><span class="time">8:30 am PKT</span></div>
+  <div class="badge">Uploaded: 13 Dec 2026, 7:25 pm PKT</div>
+  <p class="cap">Good night. Rest your heart, tomorrow is a fresh start.</p>
+  <div class="btns">
+    <a class="btn download" href="post-15.png" download="positive-power-post-15.png">Download</a>
+    <button class="btn copy" onclick="copyCaption(this)" data-caption="Good night. Rest your heart, tomorrow is a fresh start.">Copy Caption</button>
+    <button class="btn delete" onclick="deleteCard(this,'post-15')">Delete</button>
+  </div>
+</article>
+<div class="empty" id="empty">All posts deleted.</div></main>
+<footer>Powered by Muhammad Abubaker Hamza</footer></div>
+<script>
+var KEY='positive-power-site-v1';
+function deleted(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
+function applyDeleted(){var d=deleted(),left=0;document.querySelectorAll('.card').forEach(function(c){if(d.indexOf(c.dataset.id)>=0){c.remove()}else{left++}});document.getElementById('count').textContent=left+(left===1?' post':' posts');document.getElementById('empty').style.display=left?'none':'block';}
+function copyCaption(btn){var t=btn.dataset.caption;function done(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(function(){fallback()})}else{fallback()}
+function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done()}}
+function deleteCard(btn,id){if(!btn.classList.contains('armed')){btn.classList.add('armed');btn.textContent='Tap again to delete';setTimeout(function(){btn.classList.remove('armed');btn.textContent='Delete'},3000);return}
+var d=deleted();if(d.indexOf(id)<0)d.push(id);localStorage.setItem(KEY,JSON.stringify(d));applyDeleted();}
+applyDeleted();
+</script></body></html>
